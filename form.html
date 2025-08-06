@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Booking Form – SM Travels</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Header -->
+  <header class="navbar">
+    <div class="logo-area">
+      <img src="river.jpg" alt="SM Logo" class="logo" />
+      <span class="brand">SM Travels</span>
+    </div>
+    <nav class="nav-links">
+      <a href="index.html">Home</a>
+      <a href="booking.html">Booking</a>
+      <a href="contact.html">Contact</a>
+      <a href="about.html">About</a>
+    </nav>
+  </header>
+
+  <!-- Booking Form -->
+  <section class="form-section">
+    <h2>Book Your Travel</h2>
+    <form id="bookingForm" class="form-box">
+      <label for="name">Full Name:</label>
+      <input type="text" id="name" name="name" required>
+
+      <label for="email">Email ID:</label>
+      <input type="email" id="email" name="email" required>
+
+      <label for="phone">Phone Number:</label>
+      <input type="tel" id="phone" name="phone" required>
+
+      <!--
+      <label for="destination">Destination:</label>
+      <select id="destination" name="destination" required>
+        <option value="">--Select--</option>
+        <option value="kerala">Kerala</option>
+        <option value="karnataka">Karnataka</option>
+        <option value="delhi">Delhi</option>
+        <option value="vietnam">Vietnam</option>
+        <option value="istanbul">Istanbul</option>
+        <option value="southkorea">South Korea</option>
+      </select>
+
+      <label for="date">Travel Date:</label>
+      <input type="date" id="date" name="date" required>
+      -->
+
+      <button type="submit" class="btn">Submit</button>
+    </form>
+
+    <div id="confirmationMsg" class="confirmation"></div>
+  </section>
+
+  <!-- JS Validation -->
+  <script>
+    const form = document.getElementById('bookingForm');
+    const msg = document.getElementById('confirmationMsg');
+
+    form.addEventListener('submit', function (e) {
+      e.preventDefault();
+
+      // Input values
+      const name = document.getElementById('name').value.trim();
+      const email = document.getElementById('email').value.trim();
+      const phone = document.getElementById('phone').value.trim();
+
+      // Name should contain only letters and space
+      const namePattern = /^[a-zA-Z\s]+$/;
+      if (!namePattern.test(name)) {
+        alert("Please enter a valid name (letters and spaces only).");
+        return;
+      }
+
+      // Phone should be 10 digits
+      const phonePattern = /^\d{10}$/;
+      if (!phonePattern.test(phone)) {
+        alert("Please enter a valid 10-digit phone number.");
+        return;
+      }
+
+      // If all is valid
+      msg.innerHTML = "<p>✅ Booking submitted successfully! We'll contact you soon.</p>";
+      msg.style.display = "block";
+      form.reset();
+    });
+  </script>
+
+</body>
+</html>

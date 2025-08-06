@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Travel Package – SM Travels</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Header -->
+  <header class="navbar">
+    <div class="logo-area">
+      <img src="river.jpg" alt="SM Logo" class="logo" />
+      <span class="brand">SM Travels</span>
+    </div>
+    <nav class="nav-links">
+      <a href="index.html">Home</a>
+      <a href="booking.html">Booking</a>
+      <a href="contact.html">Contact</a>
+      <a href="about.html">About</a>
+    </nav>
+  </header>
+
+  <!-- Travel Package -->
+  <section class="travel-section">
+    <h2 id="packageTitle">Travel Package</h2>
+    <div id="packageDetails" class="package-card"></div>
+  </section>
+
+  <script>
+    const urlParams = new URLSearchParams(window.location.search);
+    const place = urlParams.get('place');
+
+    const title = document.getElementById("packageTitle");
+    const details = document.getElementById("packageDetails");
+
+    const packages = {
+      kerala: {
+        title: "Kerala Package 🌴",
+        plans: [
+          { days: "1 Day", info: "Local sightseeing in Munnar", amount: "₹3,000" },
+          { days: "2 Days", info: "Munnar and Tea Garden visit", amount: "₹6,500" },
+          { days: "3 Days", info: "Munnar & Alleppey with Houseboat Stay", amount: "₹10,500" },
+          { days: "1 Week", info: "Full Kerala tour including Kochi & Trivandrum", amount: "₹25,000" }
+        ]
+      },
+      karnataka: {
+        title: "Karnataka Package 🏞",
+        plans: [
+          { days: "1 Day", info: "Mysore Palace visit", amount: "₹2,800" },
+          { days: "2 Days", info: "Mysore & Coorg Nature Trip", amount: "₹6,000" },
+          { days: "3 Days", info: "Coorg, Mysore & Srirangapatna", amount: "₹9,500" },
+          { days: "1 Week", info: "Full heritage tour including Hampi & Badami", amount: "₹22,000" }
+        ]
+      },
+      delhi: {
+        title: "Delhi Package 🏙",
+        plans: [
+          { days: "1 Day", info: "City tour - India Gate, Red Fort", amount: "₹2,500" },
+          { days: "2 Days", info: "Akshardham, Qutub Minar, Delhi Market", amount: "₹5,200" },
+          { days: "3 Days", info: "Full city exploration + Metro Tour", amount: "₹8,000" },
+          { days: "1 Week", info: "Delhi with Agra & Jaipur", amount: "₹19,000" }
+        ]
+      },
+      vietnam: {
+        title: "Vietnam Package 🏖",
+        plans: [
+          { days: "3 Days", info: "Hanoi City Tour + Cruise", amount: "₹38,000" },
+          { days: "1 Week", info: "Hanoi + Halong Bay + Da Nang", amount: "₹65,000" }
+        ]
+      },
+      istanbul: {
+        title: "Istanbul Package 🕌",
+        plans: [
+          { days: "3 Days", info: "Blue Mosque, Hagia Sophia, Local Food Tour", amount: "₹42,000" },
+          { days: "1 Week", info: "Istanbul + Bursa + Cruise", amount: "₹70,000" }
+        ]
+      },
+      southkorea: {
+        title: "South Korea Package 🌸",
+        plans: [
+          { days: "3 Days", info: "Seoul Sightseeing + K-pop Museum", amount: "₹48,000" },
+          { days: "1 Week", info: "Seoul + Busan + Palace Visit + Markets", amount: "₹78,000" }
+        ]
+      }
+    };
+
+    if (place && packages[place]) {
+      const pkg = packages[place];
+      title.textContent = pkg.title;
+
+      let planHTML = `<h3>${pkg.title}</h3><ul>`;
+      pkg.plans.forEach(plan => {
+        planHTML += `
+          <li>
+            <strong>${plan.days}:</strong> ${plan.info}<br/>
+            <span>Approx. Amount: <strong>${plan.amount}</strong></span>
+          </li><br/>
+        `;
+      });
+      planHTML += `</ul><a href="form.html" class="btn">Book Now</a>`;
+
+      details.innerHTML = planHTML;
+
+    } else {
+      title.textContent = "Destination Not Found";
+      details.innerHTML = "<p>Please go back and select a valid destination.</p>";
+    }
+  </script>
+
+</body>
+</html>

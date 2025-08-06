@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Booking – SM Travels</title>
+  <link rel="stylesheet" href="style.css" />
+  <style>
+    .booking-section {
+      padding: 40px 20px;
+      text-align: center;
+    }
+
+    .booking-buttons {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 20px;
+      margin-bottom: 30px;
+    }
+
+    .btn {
+      padding: 12px 24px;
+      background-color: #00b4d8;
+      color: white;
+      border: none;
+      border-radius: 6px;
+      text-decoration: none;
+      font-weight: bold;
+      transition: background 0.3s;
+    }
+
+    .btn:hover {
+      background-color: #0077b6;
+    }
+
+    .trip-overview {
+      max-width: 900px;
+      margin: 0 auto 40px auto;
+      padding: 20px;
+      background: #ffffff;
+      border-radius: 12px;
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+      text-align: left;
+    }
+
+    .trip-overview h3 {
+      color: #0077b6;
+      margin-bottom: 10px;
+    }
+
+    .trip-overview p {
+      color: #444;
+      line-height: 1.6;
+    }
+
+    @media (max-width: 768px) {
+      .trip-overview {
+        padding: 15px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Header -->
+  <header class="navbar">
+    <div class="logo-area">
+      <img src="river.jpg" alt="SM Logo" class="logo" />
+      <span class="brand">SM Travels</span>
+    </div>
+    <nav class="nav-links">
+      <a href="index.html">Home</a>
+      <a href="booking.html" class="active">Booking</a>
+      <a href="contact.html">Contact</a>
+      <a href="about.html">About</a>
+    </nav>
+  </header>
+
+  <!-- Booking Section -->
+  <main class="booking-section">
+    <h1>Book Your Travel</h1>
+    <p>Select your preferred type of travel:</p>
+
+    <div class="booking-buttons">
+      <a href="indoor.html" class="btn">Indoor Travel</a>
+ 
+    </div>
+
+    <!-- Indoor Trip Overview -->
+    <div class="trip-overview">
+      <h3>Indoor State Trips Overview</h3>
+      <p>
+        Explore amazing destinations like <strong>Kerala</strong>, <strong>Karnataka</strong>, and <strong>Delhi</strong> with our state-level packages. 
+        Travel comfortably in <strong>2-wheelers, 4-wheelers, 62-seater or 82-seater buses</strong>. All trips include sightseeing, hotel stay, and local guidance.
+      </p>
+    </div><div class="booking-buttons">
+            <a href="outdoor.html" class="btn">Outdoor Travel</a></div>
+    <!-- Outdoor Trip Overview -->
+    <div class="trip-overview">
+      <h3>Outdoor International Trips Overview</h3>
+      <p>
+        Discover the beauty of international spots like <strong>Vietnam</strong>, <strong>Istanbul</strong>, and <strong>South Korea</strong> through our flight-inclusive packages. 
+        Enjoy luxury stays, food, guided tours, and hassle-free travel arrangements — perfect for family, honeymoon, or group vacations.
+      </p>
+    </div>
+  </main>
+  <footer class="footer">
+    <div class="footer-container">
+      <div class="footer-about">
+        <h3>SM Travels</h3>
+        <p>Your trusted travel companion for memorable journeys.</p>
+      </div>
+     <!-- <div class="footer-links">
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="booking.html">Booking</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>-->
+      <div class="footer-contact">
+        <h4>Contact Us</h4>
+        <p>Email: contact@smtravels.com</p>
+        <p>Phone: +91 98765 43210</p>
+        <p>Location: Dindigul, Tamil Nadu</p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2025 SM Travels. All Rights Reserved.</p>
+    </div>
+  </footer>
+</body>
+</html>

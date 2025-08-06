@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Contact - SM Travels</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="navbar">
+    <div class="logo-area">
+      <img src="mountain.jpg" alt="SM Logo" class="logo" />
+      <span class="brand">SM Travels</span>
+    </div>
+    <nav class="nav-links">
+      <a href="index.html">Home</a>
+      <a href="booking.html">Booking</a>
+      <a href="contact.html" class="active">Contact</a>
+      <a href="about.html">About</a>
+    </nav>
+  </header>
+
+  <main class="section contact-section">
+    <h2>Contact Us</h2>
+    <p>Email: smtravel@example.com</p>
+    <p>Phone: +91-9876543210</p>
+    <p>Address: SM Travels, Anna Nagar, Dindigul, Tamil Nadu, India</p>
+
+    <form id="contactForm" class="form-box">
+      <label for="name">Name:</label>
+      <input type="text" id="name" placeholder="Your name" required>
+
+      <label for="email">Email:</label>
+      <input type="email" id="email" placeholder="Your email" required>
+
+      <label for="message">Message:</label>
+      <textarea id="message" placeholder="Your message" rows="4" required></textarea>
+
+      <button type="submit" class="btn">Send</button>
+      <div id="responseMsg" class="confirmation"></div>
+    </form>
+  </main>
+
+  <script src="script.js"></script>
+    <footer class="footer">
+    <div class="footer-container">
+      <div class="footer-about">
+        <h3>SM Travels</h3>
+        <p>Your trusted travel companion for memorable journeys.</p>
+      </div>
+     <!-- <div class="footer-links">
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="booking.html">Booking</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>-->
+      <div class="footer-contact">
+        <h4>Contact Us</h4>
+        <p>Email: contact@smtravels.com</p>
+        <p>Phone: +91 98765 43210</p>
+        <p>Location: Dindigul, Tamil Nadu</p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2025 SM Travels. All Rights Reserved.</p>
+    </div>
+  </footer>
+</body>
+</html>
